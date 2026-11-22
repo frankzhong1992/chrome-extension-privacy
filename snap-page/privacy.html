@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SnapPage privacy policy</title>
+    <style>
+      body {
+        margin: 0;
+        background: #fff;
+        color: #1a1d12;
+        font: 16px/1.55 "Segoe UI", system-ui, sans-serif;
+      }
+      main {
+        max-width: 40rem;
+        margin: 0 auto;
+        padding: 32px 20px 64px;
+      }
+      h1 {
+        font-size: 1.6rem;
+        margin: 0 0 8px;
+      }
+      h2 {
+        font-size: 1.05rem;
+        margin: 28px 0 8px;
+      }
+      p,
+      li {
+        margin: 0;
+      }
+      ul {
+        margin: 8px 0 0;
+        padding-left: 1.2em;
+      }
+      li + li {
+        margin-top: 4px;
+      }
+      .updated {
+        color: #5c574e;
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>SnapPage privacy policy</h1>
+      <p class="updated">Last updated: November 22, 2026</p>
+
+      <p>
+        SnapPage is a Chrome extension that captures webpage screenshots (visible
+        area, selected region, or full-page scroll), lets you edit them locally
+        (frames, resize, annotations, mosaic redaction), and export PNG or JPG
+        files. This policy describes what the extension stores and what it does
+        not do.
+      </p>
+
+      <h2>Data we do not collect</h2>
+      <p>
+        SnapPage does not collect, sell, or share personal information. There is
+        no account system, no analytics SDK, and no advertising. Screenshot
+        images and page content are not uploaded to the developer or to any
+        third-party server operated by the developer.
+      </p>
+
+      <h2>Data processed on your device</h2>
+      <ul>
+        <li>
+          <strong>Screenshots and edits</strong> — temporarily stored in your
+          browser (IndexedDB / memory) so you can annotate, redact, resize, apply
+          frames, and export. This data stays in the browser profile where the
+          extension is installed.
+        </li>
+        <li>
+          <strong>Language preference</strong> — saved via
+          <code>chrome.storage.sync</code> so the UI language can sync across
+          your Chrome browsers signed into the same account.
+        </li>
+        <li>
+          <strong>Exported files</strong> — when you choose to download, the
+          extension saves PNG/JPG files through the Chrome Downloads API to your
+          computer (typically under <code>Downloads/SnapPage/</code>).
+        </li>
+      </ul>
+
+      <h2>How the data is used</h2>
+      <p>
+        Local screenshot and edit data are used only to show the editor and to
+        produce the file you export. Language preference is used only to display
+        the interface. None of this data is sold, used for advertising, or used
+        for credit or lending decisions.
+      </p>
+
+      <h2>Network requests</h2>
+      <p>
+        SnapPage does not send screenshots, page content, or personal data to a
+        developer-operated remote server. Capture and editing run entirely in
+        your browser.
+      </p>
+
+      <h2>Permissions</h2>
+      <p>
+        The extension requests tab, scripting, downloads, storage, and broad
+        host access so you can capture screenshots on normal http/https pages you
+        choose and save exports. Content scripts for scroll capture or region
+        selection run only after you start a capture from the popup or a keyboard
+        shortcut — not on every page load. The extension does not scrape or
+        transmit page content for any other purpose.
+      </p>
+
+      <h2>Deleting data</h2>
+      <p>
+        Closing or finishing with the editor clears temporary capture data as the
+        extension manages its local store. Uninstalling the extension removes
+        data stored by the extension in that browser profile. Files already saved
+        to your Downloads folder remain on your computer until you delete them.
+      </p>
+
+      <h2>Children</h2>
+      <p>This extension is not directed at children under 13.</p>
+
+      <h2>Changes</h2>
+      <p>
+        If this policy changes, the “Last updated” date above will be revised.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions, use the developer email shown on the Chrome Web
+        Store listing for this extension.
+      </p>
+    </main>
+  </body>
+</html>
