@@ -3,65 +3,134 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>X Video Downloader</title>
+    <title>X Video Downloader — Save Twitter Videos &amp; GIFs</title>
+    <meta
+      name="description"
+      content="One-click video and GIF downloader for X (Twitter). Save HD MP4 videos in multiple resolutions or batch download from any page."
+    />
     <style>
       :root {
+        color-scheme: light;
         --ink: #152033;
         --muted: #5c6b7e;
-        --accent: #244878;
         --bg: #f4f6f9;
+        --card: #fff;
+        --line: #d7dee8;
+        --accent: #244878;
       }
+      * { box-sizing: border-box; }
       body {
         margin: 0;
-        min-height: 100vh;
-        font: 16px/1.5 "Segoe UI", system-ui, sans-serif;
+        font: 16px/1.55 "Segoe UI", "IBM Plex Sans", system-ui, sans-serif;
         color: var(--ink);
         background:
-          radial-gradient(90% 70% at 10% 0%, #d9e4f4, transparent 55%),
+          radial-gradient(100% 60% at 0% 0%, #d9e4f4 0%, transparent 55%),
           var(--bg);
-        display: grid;
-        place-items: center;
-        padding: 32px 16px;
       }
-      main { max-width: 560px; }
-      h1 { margin: 0 0 8px; letter-spacing: -0.02em; }
-      p { color: var(--muted); }
-      a {
-        display: inline-block;
-        margin-top: 12px;
-        margin-right: 12px;
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 48px 20px 72px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 2rem;
+        letter-spacing: -0.03em;
+        line-height: 1.15;
+      }
+      h2 { margin: 28px 0 8px; font-size: 1.15rem; }
+      p, li { color: var(--ink); }
+      .lede { font-size: 1.05rem; color: var(--muted); margin-top: 0; }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        padding: 18px 20px;
+        margin-top: 14px;
+      }
+      .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+      a.button, a.link {
         color: var(--accent);
-        font-weight: 650;
+        font-weight: 680;
+        text-decoration: none;
       }
-      .note {
-        margin-top: 24px;
-        font-size: 13px;
-        color: var(--muted);
+      a.button {
+        display: inline-block;
+        background: var(--accent);
+        color: #f5f8fc;
+        border-radius: 10px;
+        padding: 10px 14px;
       }
+      ul { margin: 8px 0 0; padding-left: 1.15rem; }
+      li + li { margin-top: 6px; }
+      .muted { color: var(--muted); }
+      .faq dt { font-weight: 700; margin-top: 14px; }
+      .faq dd { margin: 4px 0 0; color: var(--muted); }
     </style>
   </head>
   <body>
     <main>
       <h1>X Video Downloader</h1>
-      <p>
-        Chrome extension to download videos from X with quality selection and
-        batch save. Not affiliated with X Corp.
+      <p class="lede">
+        Save videos and GIFs from X (formerly Twitter) to your computer in HD MP4.
+        This is an independent extension and is not affiliated with X Corp.
       </p>
-      <a href="./privacy.html">Privacy Policy</a>
-      <a id="store" href="#" hidden>Chrome Web Store</a>
-      <p class="note">
-        Only download content you have the right to save. Respect copyright and
-        X’s Terms of Service.
-      </p>
+      <div class="actions">
+        <a class="button" id="store" href="https://chromewebstore.google.com/detail/ajalgpnedgoeifogpoonflogiodpmp">Chrome Web Store</a>
+        <a class="link" href="./privacy.html">Privacy Policy</a>
+      </div>
+
+      <section class="card">
+        <h2>Key features</h2>
+        <ul>
+          <li><strong>One-click download</strong> on X video posts.</li>
+          <li><strong>Quality options:</strong> 1080p, 720p, and 480p MP4.</li>
+          <li><strong>Batch download</strong> of videos and GIFs on the current timeline or thread.</li>
+          <li><strong>GIFs saved as MP4.</strong></li>
+          <li><strong>Private and ad-free.</strong> No ads, no tracking, no third-party download servers. Files save through Chrome Downloads.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>How to use</h2>
+        <ol>
+          <li>Open x.com and browse any post with a video or GIF.</li>
+          <li>Click Download under the video, or open the extension icon for batch download.</li>
+          <li>Pick 1080p, 720p, or 480p. The MP4 saves to your Downloads folder.</li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>FAQ</h2>
+        <dl class="faq">
+          <dt>Why can’t I download a specific video?</dt>
+          <dd>
+            Private accounts, protected posts, and deleted posts cannot be accessed.
+            For age-restricted or sensitive media, sign in to X and make sure you can already view it.
+          </dd>
+          <dt>Where are files saved?</dt>
+          <dd>Files go to your browser’s default Downloads folder.</dd>
+          <dt>Does this extension collect data?</dt>
+          <dd>
+            No analytics and no accounts. It remembers your quality choice and how many videos you have saved, only on this device, so it can show a rating prompt after a few successful downloads.
+            See the <a href="./privacy.html">privacy policy</a>.
+          </dd>
+          <dt>Something went wrong</dt>
+          <dd>
+            Refresh the X tab, confirm the post is still available, and try Download again.
+            If it keeps failing, describe the post type (public video, GIF, sensitive media) on the Chrome Web Store listing so the next version can cover it.
+          </dd>
+        </dl>
+      </section>
+
+      <section class="card">
+        <h2>Disclaimer</h2>
+        <p>
+          This extension is an independent tool and is not affiliated with, endorsed by, or sponsored by X Corp.
+          Please respect copyright owners and X’s Terms of Service. Only download media you have permission to save.
+        </p>
+        <p class="muted">Official website and support page for the Chrome Web Store listing.</p>
+      </section>
     </main>
-    <script>
-      // After publishing, set STORE_URL to your listing URL.
-      const STORE_URL = "";
-      if (STORE_URL) {
-        const a = document.getElementById("store");
-        a.href = STORE_URL;
-        a.hidden = false;
-      }
-    </script>
   </body>
 </html>
