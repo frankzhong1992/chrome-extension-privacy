@@ -48,19 +48,38 @@
         padding: 18px 20px;
         margin-top: 14px;
       }
-      .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
-      a.button, a.link {
-        color: var(--accent);
-        font-weight: 680;
-        text-decoration: none;
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 12px;
+        margin-top: 20px;
       }
       a.button {
-        display: inline-block;
-        background: var(--accent);
-        color: #f5f8fc;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 42px;
+        padding: 0 16px;
         border-radius: 10px;
-        padding: 10px 14px;
+        border: 1px solid transparent;
+        font-size: 0.95rem;
+        font-weight: 650;
+        line-height: 1;
+        text-decoration: none;
       }
+      a.button.primary {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #f5f8fc;
+      }
+      a.button.primary:hover { background: #1b3860; }
+      a.button.secondary {
+        background: var(--card);
+        border-color: #c5d0de;
+        color: var(--accent);
+      }
+      a.button.secondary:hover { background: #eef3f9; }
       ul { margin: 8px 0 0; padding-left: 1.15rem; }
       li + li { margin-top: 6px; }
       .muted { color: var(--muted); }
@@ -76,8 +95,8 @@
         This is an independent extension and is not affiliated with X Corp.
       </p>
       <div class="actions">
-        <a class="button" id="store" href="https://chromewebstore.google.com/detail/ajalgpnedgoeifogpoonflogiodpmp">Chrome Web Store</a>
-        <a class="link" href="./privacy.html">Privacy Policy</a>
+        <a class="button primary" id="store" href="https://chromewebstore.google.com/detail/ajalgpnedgdoeifofgpoonflogiodpmp">Chrome Web Store</a>
+        <a class="button secondary" href="./privacy.html">Privacy Policy</a>
       </div>
 
       <section class="card">
