@@ -45,7 +45,7 @@
   <body>
     <main>
       <h1>SnapPage privacy policy</h1>
-      <p class="updated">Last updated: November 22, 2026</p>
+      <p class="updated">Last updated: December 6, 2026</p>
 
       <p>
         SnapPage is a Chrome extension that captures webpage screenshots (visible
@@ -72,9 +72,20 @@
           extension is installed.
         </li>
         <li>
+          <strong>Current tab URL</strong> — read only to detect pages Chrome
+          does not allow extensions to control (for example
+          <code>chrome://</code>) and to show that warning in the popup. The URL
+          is not uploaded.
+        </li>
+        <li>
           <strong>Language preference</strong> — saved via
           <code>chrome.storage.sync</code> so the UI language can sync across
           your Chrome browsers signed into the same account.
+        </li>
+        <li>
+          <strong>First-run tips</strong> — whether you dismissed the welcome /
+          editor coach is saved via <code>chrome.storage.local</code> on this
+          device only.
         </li>
         <li>
           <strong>Exported files</strong> — when you choose to download, the
@@ -86,9 +97,10 @@
       <h2>How the data is used</h2>
       <p>
         Local screenshot and edit data are used only to show the editor and to
-        produce the file you export. Language preference is used only to display
-        the interface. None of this data is sold, used for advertising, or used
-        for credit or lending decisions.
+        produce the file you export. Language preference and first-run flags are
+        used only to display the interface. The current tab URL is used only for
+        restriction warnings. None of this data is sold, used for advertising, or
+        used for credit or lending decisions.
       </p>
 
       <h2>Network requests</h2>
@@ -100,11 +112,11 @@
 
       <h2>Permissions</h2>
       <p>
-        The extension requests tab, scripting, downloads, storage, and broad
+        The extension requests tabs, scripting, downloads, storage, and broad
         host access so you can capture screenshots on normal http/https pages you
-        choose and save exports. Content scripts for scroll capture or region
-        selection run only after you start a capture from the popup or a keyboard
-        shortcut — not on every page load. The extension does not scrape or
+        choose (toolbar, popup, or Alt+Shift shortcuts) and save exports. Content
+        scripts for scroll capture or region selection run only after you start a
+        capture — not on every page load. The extension does not scrape or
         transmit page content for any other purpose.
       </p>
 
